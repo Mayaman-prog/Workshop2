@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Mayaman Ram - Portfolio</title>
+
+	<!-- Custom CSS -->
+	<link rel="stylesheet" type="text/css" href="./css/style.css">
+
+	<!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+</head>
+<body>
+
+	<!-- Header Section -->
+	<header id="hero" class="site-hero">
+		<video id="video-background" autoplay muted loop>
+            <source src="./videos/backgroundplay.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+        </video>
+
+        <nav class="navbar">
+            <a class="logo" href="#hero">Mayaman Ram</a>
+
+        	<ul class="nav-links" id="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="menu-button"
+              class="menu-toggle"
+              aria-expanded="false"
+              aria-label="Toggle navigation">☰</button>
+        </nav>
+
+        <div class="hero-content">
+            <h1 class="hero-title typing">Mayaman Ram</h1>
+            <p class="hero-sub">Frontend Developer & UI enthusiast</p>
+            <img src="images/profile.jpg" class="profile-img" alt="Profile">
+            <div class="hero-cta">
+                <a class="btn primary" href="#projects">See Projects</a>
+                <a class="btn outline" href="#contact">Contact Me</a>
+            </div>
+        </div>
+	</header>
+
+    <main>
+        <!-- About Section -->
+        <section id="about" class="section about">
+    		<h2 id="about-heading">About Me</h2>
+    		<p>
+                I am a web designer and frontend developer with a focus on modern, responsive interfaces using HTML5, CSS3 (Flexbox & Grid), and vanilla JavaScript. I build accessible, performant websites and interactive UI components.
+            </p>
+	   </section>
+
+	   <!-- Skills -->
+	   <section id="skills" class="section skills">
+		  <h2 id="skills-heading">Skills</h2>
+            <div class="skills-container">
+                <button class="skill-box">HTML</button>
+                <button class="skill-box">CSS</button>
+                <button class="skill-box">JavaScript</button>
+                <button class="skill-box">React</button>
+                <button class="skill-box">Node</button>
+                <button class="skill-box">SQL</button>
+            </div>
+	   </section>
+
+	   <!-- Projects -->
+	   <section id="projects" class="section projects">
+        <h2 id="projects-heading">Projects</h2>
+
+        <div id="projects-grid" class="projects-grid">
+            <article class="project-card" data-aos="fade-up">
+                <img src="./images/Netflix_Clone.png" alt="Netflix Clone screenshot">
+                <h3>Netflix Clone</h3>
+                <p>A responsive Netflix-style movie streaming UI that fetches movie data from an API.</p>
+                <a class="project-link" href="#" role="button">View</a>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="100">
+                <img src="./images/Password_Generator.png" alt="Password Generator screenshot">
+                <h3>Password Generator</h3>
+                <p>Generates secure passwords with options for numbers, symbols and length.</p>
+                <a class="project-link" href="#" role="button">View</a>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="200">
+                <img src="./images/QR_Code_Scanner.png" alt="QR Code Scanner screenshot">
+                <h3>QR Code Scanner</h3>
+                <p>Real-time QR scanner using the device camera and JS detection libraries.</p>
+                <a class="project-link" href="#" role="button">View</a>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="300">
+                <img src="./images/Text_to_Speech.png" alt="Text to Speech screenshot">
+                <h3>Text to Speech</h3>
+                <p>A React app that converts typed text to speech using the Web Speech API.</p>
+                <a class="project-link" href="#" role="button">View</a>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="400">
+                <img src="./images/Grocery.png">
+                <h3>Grocery</h3>
+                <p>A responsive e-commerce grocery website featuring product categories, shopping cart, user login, and dynamic product sliders built with HTML, CSS, and JavaScript.</p>
+                <a class="project-link" href="#" role="button">View</a>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="500">
+                <img src="./images/Youtube_Clone.png">
+                <h3>Youtube Clone</h3>
+                <p>A React-based YouTube Clone featuring video search, playback, and dynamic content fetching using the YouTube API.</p>
+                <a class="project-link" href="#" role="button">View</a>
+            </article>
+        </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <h2 id="contact-heading">Contact Me</h2>
+
+            <form id="contact-form-id" class="contact-form" novalidate>
+                <label for="name" class="form-label">Name: </label>
+                <input type="name" name="name" id="name" placeholder="Enter your name" required>
+
+                <label for="email" class="form-label">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+
+                <button type="submit" class="btn primary">Send Message</button>
+            
+                <div id="form-message" class="form-message"></div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="contact-cards">
+            <p>
+                <i class="fas fa-envelope"></i> <a href="mailto:ramamit0315@gmail.com">ramamit0315@gmail.com</a>
+            </p>
+            <p>
+                <i class="fas fa-phone"></i> <a href="tel:+9779801234567">+977 9801234567</a>
+            </p>
+            <p>
+                <i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal
+            </p>
+        </div>
+        <p>&copy; <span id="year"></span> Mayaman Ram — All rights reserved.</p>
+    </footer>
+
+    <!-- AOS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>AOS.init({ duration: 900, once: false });</script>
+
+    <!-- Custom Script -->
+    <script src="./JS/script.js"></script>
+</body>
+</html>
